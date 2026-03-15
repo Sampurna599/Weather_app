@@ -1,0 +1,36 @@
+body{
+
+font-family:Arial;
+text-align:center;
+background:linear-gradient(to right,#4facfe,#00f2fe);
+
+}
+
+input{
+
+padding:10px;
+margin-top:10px;
+
+}
+
+button{
+
+padding:10px;
+
+}
+
+#weather{
+
+font-size:18px;
+margin-top:20px;
+
+}
+
+#map{
+
+height:500px;
+width:80%;
+margin:20px auto;
+border-radius:10px;
+
+}
